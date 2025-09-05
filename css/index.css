@@ -1,0 +1,71 @@
+#head-container{
+    background-color: beige;
+    border-style: ridge;
+    border-width: 2px;
+    border-radius: 3px;
+    border-color: black ;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#resume-btn{
+    border-radius: 0;
+}
+
+#nav-container{
+    margin: 2px 0 2px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 2px;
+    border-color: black ;
+}
+
+.navigator{
+    /* flex:0; */
+    height: 100%;
+    height: 20px;
+    outline: none;
+    border:none;
+    border-style: solid;
+    border-width: 1px;
+    background-color: antiquewhite;
+    width: 100%;
+    text-align-last: center;
+}
+
+.option-default{
+    text-align: center;
+}
+
+th{
+    text-align: left;
+    
+}
+
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+body{
+    background-color: rgba(233, 203, 146, 0.815);
+}
+
+select{
+    appearance: none;
+}
+
+option{
+    overflow: hidden;
+}
+
+embed{
+    width: 100%;
+    height: 570px;
+}
